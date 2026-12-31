@@ -7,7 +7,7 @@ CAIO(1)                  User Commands                  CAIO(1)
     caio - software engineer 
 
 <b>SYNOPSIS</b>
-    caio [--java | --csharp | --cpp | --python] <i>problem</i>
+    caio [--java | --c | --csharp | --cpp | --python] <i>problem</i>
 
 <b>DESCRIPTION</b>
     Computer Science student at Mackenzie, graduating Dec 2027.
